@@ -138,7 +138,3 @@ npm run dev
 ```
 
 Run `npm run build` and `npx vite preview` for a production preview. The [GitHub Actions workflow](.github/workflows/pages.yml) runs the test suite, builds the application and publishes the `dist` directory to GitHub Pages on pushes to the main branch.
-
-## Attribution
-
-The analytical concept draws on [Harsha Gotan’s CustomerLens](https://github.com/Harsha-Gotan/CustomerLens-Cohort-Retention-Intelligence). This implementation uses an independent JavaScript analytics engine, synthetic transaction generator and web interface. Icons by Lucide. Typography by DM Sans.
